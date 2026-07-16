@@ -1,0 +1,5 @@
+<div cdkDropList class="example-list limited-list" (cdkDropListDropped)="drop($event)">
+  @for (jugador of Jugadores; track jugador) {
+    <div class="example-box" cdkDrag>{{ jugador.posicion+" - "+jugador.nombre+" - "+jugador.numero }}</div>
+  }
+</div>

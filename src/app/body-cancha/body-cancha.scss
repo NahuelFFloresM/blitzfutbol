@@ -1,0 +1,18 @@
+.container{
+    background-image: url("/fondocancha.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.player-card{
+  width: fit-content;
+  border-radius: 5%;
+  padding: 10px;
+  color: black;
+}
+
+@media (max-width:767px) {
+  .navbar-nav .open .dropdown-menu {
+    background-color:#000;
+  }
+}

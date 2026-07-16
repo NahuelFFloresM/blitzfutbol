@@ -1,0 +1,212 @@
+<div class="row p-3">
+    <div class="col d-flex justify-content-evenly">
+        <p>Formación del Equipo: </p>
+        <select #t (change)="onChange(t.value)">
+            <option value="1">4-3-3 </option>
+            <option value="2">3-4-3</option>
+            <option value="3">Option 3 </option>
+        </select>
+        <!-- <p>Selected: {{ Opcion }}</p> -->
+    </div>
+</div>
+
+
+@if (Opcion == 1){
+    <div class="container">
+        <div class="row justify-content-md-center fila-jugador text-center mx-auto text-white limited-list">
+            <div class="row justify-content-center">
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[0]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[0]?.nombre+" - "+Jugadores[0]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[1]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[1]?.nombre+" - "+Jugadores[1]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[2]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[2]?.nombre+" - "+Jugadores[2]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[3]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[3]?.nombre+" - "+Jugadores[3]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[4]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[4]?.nombre+" - "+Jugadores[4]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[5]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[5]?.nombre+" - "+Jugadores[5]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[6]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[6]?.nombre+" - "+Jugadores[6]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[7]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[7]?.nombre+" - "+Jugadores[7]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[8]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[8]?.nombre+" - "+Jugadores[8]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[9]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[9]?.nombre+" - "+Jugadores[9]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[10]?.posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[10]?.nombre+" - "+Jugadores[10]?.numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+@if (Opcion == 2){
+    <div class="container">
+        <div class="row justify-content-md-center fila-jugador text-center mx-auto">
+            <div class="row justify-content-center">
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[0].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[0].nombre+" - "+Jugadores[0].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[1].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[1].nombre+" - "+Jugadores[1].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[2].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[2].nombre+" - "+Jugadores[2].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[3].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[3].nombre+" - "+Jugadores[3].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[4].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[4].nombre+" - "+Jugadores[4].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div><div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[5].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[5].nombre+" - "+Jugadores[5].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div><div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[6].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[6].nombre+" - "+Jugadores[6].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div><div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[7].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[7].nombre+" - "+Jugadores[7].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[8].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[8].nombre+" - "+Jugadores[8].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div><div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[9].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[9].nombre+" - "+Jugadores[9].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div><div class="col">
+                    <div class="d-flex justify-content-center p-2">
+                        <div class="bg-success player-card">
+                            <span class="label label-danger">{{Jugadores ? Jugadores[10].posicion: "SP" }}</span>
+                            <h4>{{Jugadores ? Jugadores[10].nombre+" - "+Jugadores[10].numero:"Sin nombre"}}</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
