@@ -4,5 +4,4 @@ export interface Jugador {
     posicion: string,
     numero: number,
     fotoUrl: string,
-    id:number
 }

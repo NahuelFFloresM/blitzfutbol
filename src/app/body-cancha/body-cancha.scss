@@ -1,14 +1,16 @@
-.container{
-    background-image: url("/fondocancha.jpg");
+.container,.container-fluid{
+    background-image: url("/fondocanchamitad.jpg");
     background-repeat: no-repeat;
     background-size: cover;
 }
 
 .player-card{
   width: fit-content;
-  border-radius: 5%;
+  border-radius: 10%;
   padding: 10px;
   color: black;
+  margin-bottom: 2rem;
+  background-color: rgb(141, 215, 240);
 }
 
 @media (max-width:767px) {

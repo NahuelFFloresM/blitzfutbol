@@ -1,5 +1,8 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { AbstractControl, FormControl, FormGroup, ReactiveFormsModule, ValidationErrors, Validators } from '@angular/forms';
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { environment } from '../../environments/environment';
+
+
 
 @Component({
   selector: 'app-login-page',
@@ -9,6 +12,9 @@ import { AbstractControl, FormControl, FormGroup, ReactiveFormsModule, Validatio
   styleUrl: './login-page.scss',
 })
 export class LoginPage {
+
+  protected apiUrl = environment.apiUrl;
+
 
   formSignUp = new FormGroup({
     email: new FormControl('',[Validators.required, Validators.email]),

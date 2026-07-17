@@ -1,0 +1,38 @@
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">New message</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form [formGroup]="formNewPl" class="row g-3" (submit)="onSubmit()" >
+          <div class="col-md-6 mb-3">
+            <label for="recipient-nombre" class="col-form-label">Nombre:</label>
+            <input type="text" class="form-control" id="recipient-nombre" placeholder="Cosme" formControlName="nombre">
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="recipient-apellido" class="col-form-label">Apellido:</label>
+            <input type="text" class="form-control" id="recipient-apellido" placeholder="Fulanito" formControlName="apellido">
+          </div>
+          <!-- TODO *Armar para posiciones de texto ej: MC, POR, DFC, MCO, etc -->
+          <div class="col-md-6 mb-3">
+            <label for="recipient-posicion" class="col-form-label">Posicion:</label>
+            <input type="text" class="form-control" id="recipient-posicion" placeholder="MC, POR, DFC, MCO..." formControlName="posicion">
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="recipient-numero" class="col-form-label">Numero Camiseta:</label>
+            <input type="text" class="form-control" id="recipient-numero" formControlName="numero">
+          </div>
+          <div class="col-12">
+            <label for="recipient-foto" class="form-label">Foto:</label>
+            <input type="text" class="form-control" id="recipient-foto" placeholder="Futuro archivo..." formControlName="fotoUrl">
+        </div>        
+        </form>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-primary" (click)="onSubmit()">Cargar Jugador</button>
+        </div>
+      </div>      
+    </div>
+  </div>
+</div>
