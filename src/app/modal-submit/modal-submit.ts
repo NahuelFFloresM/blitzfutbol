@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ViewChild } from '@angular/core';
 import { FormControl, FormGroup, Validators, ReactiveFormsModule} from '@angular/forms';
 import { environment } from '../../environments/environment';
 import { Footballteam } from '../footballteam';
@@ -13,6 +13,7 @@ import { Jugador } from '../models/jugador';
 
 export class ModalSubmit {
 
+  @ViewChild('closePostModal') closeModal: { nativeElement: { click: () => void; }; } | undefined;
 
   protected apiUrl = environment.apiUrl;
 
@@ -28,7 +29,28 @@ export class ModalSubmit {
   });
 
   // Testing de evento POST en MOCKAPI - Cambiara "recibar OK y cerrar modal"
+  // TODO emitir evento de carga de jugador para que el servicio recarge la lista.
   onSubmit(){
-    this.teamService.postNewPlayer(this.formNewPl.value);
+    if (this.formNewPl.valid){
+      this.teamService.postNewPlayer(this.formNewPl.value);
+      this.formNewPl.reset();
+      this.closeModal?.nativeElement.click();
+    } else {
+      this.formNewPl.markAllAsTouched();
+    }
   }
+
+  markAllAsTouched(group: FormGroup) {
+  group.markAsTouched({ onlySelf: true });
+  Object.keys(group.controls).forEach(field => {
+    const control = group.get(field);
+    if (control instanceof FormControl) {
+      control.markAsTouched({ onlySelf: true });
+    } else if (control instanceof FormGroup) {
+      this.markAllAsTouched(control);
+    }
+  });
 }
+}
+
+

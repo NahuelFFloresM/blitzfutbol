@@ -16,10 +16,9 @@ export class Footballteam {
     return httpResource<Jugador[]>(()=> `${this.apiBaseUrl}/jugador`, {defaultValue: []}).value();
   }
 
+  // TODO: Return Response.
   postNewPlayer(jugador:any){
-    this.http.post<Jugador>(`${this.apiBaseUrl}/jugador`,jugador).subscribe((res) => {
-      return res;
-    })
+    this.http.post<Jugador>(`${this.apiBaseUrl}/jugador`,jugador);
   }
 
 }
